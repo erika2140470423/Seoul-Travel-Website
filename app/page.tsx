@@ -207,7 +207,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <div className="kicker">A LITTLE WINTER GETAWAY · 2027</div>
-          <h1>Seoul,<br /><em>slowly.</em></h1>
+          <h1>Seoul<br /></h1>
           <p className="hero-desc">
             
           </p>
@@ -259,7 +259,7 @@ export default function Home() {
             >
               <small>DAY 0{i + 1}</small>
               <strong>{label.split(' · ')[0]}</strong>
-              <span>{['抵達', '探索', '演唱會', '散步', '安國'][i]}</span>
+              <span>{['Arrival', 'Hair', 'Concert', 'Museum & Haru', 'Departure'][i]}</span>
             </button>
           ))}
         </div>
@@ -307,7 +307,7 @@ export default function Home() {
         <div className="footer-brand">S<span>.</span></div>
         <div>
           <strong>SEOUL, 2027</strong>
-          <p>Made for slow days and good memories.</p>
+          <p>Casual days</p>
         </div>
         <div className="footer-sync">
           CONTENT BY NOTION <span>·</span>{' '}
