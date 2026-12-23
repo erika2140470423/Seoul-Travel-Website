@@ -209,12 +209,12 @@ export default function Home() {
           <div className="kicker">A LITTLE WINTER GETAWAY · 2027</div>
           <h1>Seoul,<br /><em>slowly.</em></h1>
           <p className="hero-desc">
-            五天四夜的首爾散步計畫。把想去的地方、想吃的料理，慢慢收進這趟旅程。
+            
           </p>
           <div className="hero-date">
             <span>JAN</span>
             <strong>08—12</strong>
-            <span>SEOUL, SOUTH KOREA</span>
+            <span>SEOUL</span>
           </div>
         </div>
         <div className="hero-art" aria-label="Seoul travel illustration">
